@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="420" viewBox="0 0 500 420">
+<path d="M70 65 Q250 -10 430 65 L410 280 Q250 350 90 280Z" fill="#54265e" stroke="#f2b43c" stroke-width="12"/>
+<rect x="85" y="90" width="330" height="160" rx="12" fill="#2d1742" stroke="#e6c5d9" stroke-width="8"/>
+<text x="250" y="80" text-anchor="middle" font-family="Georgia" font-size="42" font-weight="bold" fill="#fff">CELADON</text>
+<text x="250" y="185" text-anchor="middle" font-family="Georgia" font-size="90" font-weight="bold" fill="#fff">GAME</text>
+<text x="250" y="240" text-anchor="middle" font-family="Arial" font-size="54" font-weight="bold" fill="#ffc93f">CORNER</text>
+<text x="250" y="330" text-anchor="middle" font-family="Georgia" font-size="27" font-style="italic" fill="#54265e">Fun Place for Everyone!</text></svg>
